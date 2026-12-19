@@ -12,7 +12,7 @@ This repository documents my self-hosted, multi-tier cybersecurity homelab built
 
 ## Network Architecture Diagram
 
-![Home Lab Network Architecture with Android Cluster & Proxmox](./MyPortfolio/Linux/homelab-architecture.jpeg)
+![Home Lab Network Architecture with Android Cluster & Proxmox](~/MyPortfolio/Linux/homelab-architecture.jpeg)
 
 > **Note:** Place the diagram image at `docs/homelab-architecture.jpg` (or update the path above to match your filename in the repository).
 
