@@ -19,3 +19,10 @@
 	*show vlan brief: showing all vlan in the switch
 
 ## pfsense Setup
+1. Configuration spec:
+	* Single File
+	* 1 Processor and 1 Core
+	* 2GB of RAM
+	* Virtual Network Adapter:
+		* Bridged = WAN
+		* Bridged = VLANs
